@@ -1,30 +1,30 @@
 class Fire < Formula
   desc "Config-first task runner with completion, detachable sessions, and an MCP server"
   homepage "https://github.com/gbenm/fire"
-  version "3.5.0"
+  version "3.5.1"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/gbenm/fire/releases/download/v#{version}/fire-v#{version}-macos-arm64.tar.gz"
-      sha256 "9b6c3853d50aea71bf1f63d0ad728b9de82b00049d0cea3a77d71bc38ee15771"
+      sha256 "7c7586482206e0564820ec08b33badadf6e0adf0deb5209ed98f1837164fed1f"
     end
 
     on_intel do
       url "https://github.com/gbenm/fire/releases/download/v#{version}/fire-v#{version}-macos-intel.tar.gz"
-      sha256 "91fa721e80da2231b27c355fc7c25dd8b49e53010c98dc586140fb6cdd061095"
+      sha256 "31deaa651d5d0c15ba2519c8bf226302c62b30133b2a6a17ae339e9dfbac3309"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/gbenm/fire/releases/download/v#{version}/fire-v#{version}-linux-arm64.tar.gz"
-      sha256 "51c8f876e68da2dac58e21b477ae1ffd4c52c7913935727d65e1fadb419b1cf3"
+      sha256 "a8092a02a528e64b837d8a61d280fc8bc1dc001ea4ba74c1c7e90c65dd668cf4"
     end
 
     on_intel do
       url "https://github.com/gbenm/fire/releases/download/v#{version}/fire-v#{version}-linux-x86_64.tar.gz"
-      sha256 "d7293763a31c8e911d7c4682d984d6d2ec85e95e59fd0ccea952be99110f4b8b"
+      sha256 "2c2f306a6975c1eecf038f516c41e702a092975a8b3fe5f8ea7379d8706d6334"
     end
   end
 
